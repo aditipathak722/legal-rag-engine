@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+python-dotenv
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+chromadb
+pypdf
+rank_bm25
+huggingface_hub
+scikit-learn
+sentence-transformers
