@@ -1,6 +1,4 @@
 import streamlit as st
-import pandas as pd
-import numpy as np
 import re
 import os
 import time
@@ -139,7 +137,7 @@ with st.sidebar:
             st.success("✅ Database Ready!")
 
     st.divider()
-    st.markdown("###System Architecture")
+    st.markdown("System Architecture")
     st.markdown('<div class="metric-box"><b>Classification Method:</b> Deterministic Regex Heuristic<br><b>Verification Metric:</b> Live Cosine Similarity</div>', unsafe_allow_html=True)
     
     if st.session_state.retriever:
@@ -224,3 +222,4 @@ else:
                         st.info(f"**⚪ SOURCE {i+1} ({d.metadata['role']}):**\n\n{d.page_content}")
                         
         st.session_state.current_query = None
+
